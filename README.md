@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 **Ashutosh-ad/Ashutosh-ad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -81,4 +81,4 @@ Explore my repositories to learn more about my development work.
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
