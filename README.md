@@ -1,11 +1,3 @@
-## Hi there 👋
-
-
-**Ashutosh-ad/Ashutosh-ad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
 # Hi, I'm Ashutosh Dwivedi 👋
 
 ### Java Backend Developer | CSE Graduate | Software Development Enthusiast
